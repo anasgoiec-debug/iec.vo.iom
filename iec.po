@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>السيرة الذاتية - عبد الجبار الإبراهيم</title>
+<style>
+    body {
+        font-family: 'Cairo', sans-serif;
+        margin: 0;
+        padding: 0;
+        background: url('https://m.media-amazon.com/images/I/81yLrBc7yGL._UF1000,1000_QL80_.jpg') center/cover fixed;
+        color: #fff;
+    }
+    header {
+        background: rgba(0, 0, 0, 0.7);
+        padding: 40px 20px;
+        text-align: center;
+    }
+    header img {
+        width: 150px;
+        height: 150px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 4px solid gold;
+        margin-bottom: 15px;
+        box-shadow: 0 0 20px rgba(255, 215, 0, 0.6);
+    }
+    header h1 {
+        margin: 0;
+        font-size: 2.2em;
+        color: gold;
+        text-shadow: 0 0 10px rgba(255, 215, 0, 0.6);
+    }
+    header p {
+        font-size: 1.2em;
+        color: #eee;
+    }
+    section {
+        max-width: 900px;
+        margin: auto;
+        padding: 20px;
+        background: rgba(0, 0, 0, 0.75);
+        border-radius: 10px;
+        margin-top: -30px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.7);
+    }
+    h2 {
+        color: gold;
+        border-bottom: 2px solid rgba(255, 215, 0, 0.4);
+        padding-bottom: 5px;
+    }
+    ul {
+        list-style: none;
+        padding: 0;
+    }
+    ul li {
+        padding: 8px 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    ul li img {
+        width: 24px;
+        height: 24px;
+        filter: brightness(1.2);
+    }
+    footer {
+        background: rgba(0, 0, 0, 0.8);
+        color: gold;
+        text-align: center;
+        padding: 15px;
+        margin-top: 30px;
+        border-top: 1px solid rgba(255, 215, 0, 0.3);
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <!-- ضع صورتك هنا -->
+    <img src="your-image.jpg" alt="صورة عبد الجبار الإبراهيم">
+    <h1>عبد الجبار الإبراهيم</h1>
+    <p>مقاول معماري - خبرة 28 سنة</p>
+</header>
+
+<section>
+    <h2>المؤهل العلمي</h2>
+    <p>شهادة ثالث ثانوي</p>
+
+    <h2>الخبرات العملية</h2>
+    <ul>
+        <li><img src="https://i.ibb.co/37xKyVH/building.png" alt=""> مقاولات معمارية</li>
+        <li><img src="https://i.ibb.co/vwYdW6g/wood.png" alt=""> نجارة</li>
+        <li><img src="https://i.ibb.co/nQpjW2B/plaster.png" alt=""> لياسة</li>
+        <li><img src="https://i.ibb.co/2Fz4PWN/brick.png" alt=""> بنيان</li>
+        <li><img src="https://i.ibb.co/7gLB1Q6/workers.png" alt=""> إدارة العمالة</li>
+    </ul>
+
+    <h2>المهارات</h2>
+    <ul>
+        <li><img src="https://i.ibb.co/PhHg9rn/project.png" alt=""> إدارة المشاريع</li>
+        <li><img src="https://i.ibb.co/HTmx94L/plan.png" alt=""> التخطيط والتنفيذ</li>
+        <li><img src="https://i.ibb.co/CMXccrs/team.png" alt=""> الإشراف على فرق العمل</li>
+        <li><img src="https://i.ibb.co/w0m9k7V/accuracy.png" alt=""> الدقة في الإنجاز</li>
+    </ul>
+
+    <h2>الإنجازات</h2>
+    <p>أكبر إنجاز في حياتي هو تربية أبنائي وبناتي.</p>
+
+    <h2>وسائل التواصل</h2>
+    <p>📞 0561098979</p>
+</section>
+
+<footer>
+    &copy; 2025 - جميع الحقوق محفوظة
+</footer>
+
+</body>
+</html>
